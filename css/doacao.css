@@ -1,0 +1,165 @@
+/* ===== RESPONSIVO ===== */
+
+/* Tablets */
+@media (max-width: 1024px) {
+    .location-box {
+        gap: 24px;
+    }
+
+    .volunteer-cards {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        padding: 10px 20px;
+        flex-wrap: wrap;
+        height: auto;
+    }
+
+    .navbar-Menu {
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    .info-food {
+        flex-direction: column;
+    }
+
+    .img-food {
+        max-width: 100%;
+    }
+
+    .img-food img {
+        height: 260px;
+    }
+
+    .volunteer-cards {
+        flex-wrap: wrap;
+    }
+
+    .volunteer-card {
+        flex: 1 1 45%;
+    }
+
+    .location-box {
+        flex-direction: column;
+    }
+
+    .location-image {
+        width: 100%;
+    }
+
+    .footer-container {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .footer-col {
+        flex: 1 1 45%;
+    }
+}
+
+/* Celulares */
+@media (max-width: 768px) {
+    .food-week,
+    .pix,
+    .volunteer,
+    .location {
+        padding: 50px 20px;
+    }
+
+    .box-food {
+        padding: 24px;
+    }
+
+    .food-title {
+        font-size: 24px;
+    }
+
+    .text-food h2 {
+        font-size: 22px;
+    }
+
+    .pix-title,
+    .volunteer-header h1,
+    .location-title h1 {
+        font-size: 24px;
+    }
+
+    .pix-card {
+        padding: 22px 20px;
+    }
+
+    .pix-field {
+        flex-direction: column;
+    }
+
+    .pix-copy {
+        padding: 12px 0;
+    }
+
+    .volunteer-card {
+        flex: 1 1 100%;
+    }
+
+    .volunteer-contact {
+        padding: 24px 20px;
+    }
+
+    .location-box {
+        padding: 20px;
+    }
+
+    .location-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer {
+        padding: 40px 24px 20px;
+    }
+
+    .footer-col {
+        flex: 1 1 100%;
+        text-align: center;
+    }
+
+    .footer-links li,
+    .footer-col p {
+        text-align: center;
+    }
+}
+
+/* Telas bem pequenas */
+@media (max-width: 480px) {
+    .navbar-Logo img {
+        height: 50px;
+    }
+
+    .navbar-Link {
+        font-size: 12px;
+    }
+
+    .food-title,
+    .pix-title,
+    .volunteer-header h1,
+    .location-title h1 {
+        font-size: 20px;
+    }
+
+    .pix-subtitle,
+    .volunteer-header p,
+    .location-title p {
+        font-size: 14px;
+    }
+
+    .phone-number {
+        font-size: 16px;
+    }
+
+    .location-text h2 {
+        font-size: 20px;
+    }
+}
